@@ -1,0 +1,3 @@
+interface:
+  display_name: "刷新 Windows 图标"
+  short_description: "替换程序图标后，检查并刷新 Windows 资源管理器中的旧图标"
